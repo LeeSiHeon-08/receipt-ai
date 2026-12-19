@@ -1,0 +1,16 @@
+# Render(render.com) 블루프린트: GitHub 저장소를 연결하면 이 설정대로 배포됩니다.
+services:
+  - type: web
+    name: receipt-ai
+    runtime: docker
+    plan: starter          # 영구 디스크는 유료 플랜부터 (free는 재시작하면 데이터가 지워짐)
+    healthCheckPath: /healthz
+    envVars:
+      - key: OPENAI_API_KEY
+        sync: false        # Render 화면에서 직접 입력 (저장소에 올리지 않음)
+      - key: OPENAI_MODEL
+        value: gpt-5-mini
+    disk:
+      name: receipt-data
+      mountPath: /var/data
+      sizeGB: 1

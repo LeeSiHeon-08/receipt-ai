@@ -1,0 +1,10 @@
+.env
+.venv
+data/
+runs/
+out/
+__pycache__/
+*.zip
+*.pptx
+*.pdf
+*.xlsx

@@ -1,0 +1,13 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+openai>=1.40
+pillow>=10.0
+python-pptx>=0.6.23
+pymupdf>=1.24
+openpyxl>=3.1
+python-dotenv>=1.0
+opencv-python-headless>=4.8
+numpy>=1.26
+# 아이폰 HEIC 사진도 받으려면 주석을 푸세요
+# pillow-heif>=0.16
